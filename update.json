@@ -1,7 +1,7 @@
 {
-    "versionCode": 3,
-    "versionName": "0.3",
-    "url": "https://github.com/Bhupendra514/payment-announcer/releases/download/v0.3/PaymentAnnouncer-0.3.apk",
-    "sha256": "700229dbaad594fafa68ccaa3c7513ef4aa5254f7f10637147347fa3b348baf2",
-    "notes": "One settings screen, in-app updates, Hindi labels."
+  "versionCode": 4,
+  "versionName": "0.3.1",
+  "url": "https://github.com/Bhupendra514/payment-announcer/releases/download/v0.3.1/2-PaymentAnnouncer-0.3.1.apk",
+  "sha256": "4a1f1c008193ce58f3e35cf6dc8c4bc186750e8c4ea9dfe1c93cd2f630b52d25",
+  "notes": "One settings screen, in-app updates, Hindi labels, maker credit."
 }
