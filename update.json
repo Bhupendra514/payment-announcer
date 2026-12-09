@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "0.3.2",
-  "url": "https://github.com/Bhupendra514/payment-announcer/releases/download/v0.3.2/3-PaymentAnnouncer-0.3.2.apk",
-  "sha256": "2f207f70fbf2e9d2126ac7c2a4c2ea30c24f22d8a37858b04c168909ac1ade4d",
-  "notes": "Clean main screen, Settings screen, payment history."
+  "versionCode": 6,
+  "versionName": "0.3.3",
+  "url": "https://github.com/Bhupendra514/payment-announcer/releases/download/v0.3.3/1-Payment.Announcer.0.3.3.apk",
+  "sha256": "30f2df47a6b75e162cb2fbf0c9c9a3e5196f7392fedcfc5e17df85448f6a7365",
+  "notes": "Background reliability: battery allow, keep-alive service, phone settings helper."
 }
